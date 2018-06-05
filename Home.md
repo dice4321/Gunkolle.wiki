@@ -22,13 +22,13 @@ Back out to home and you're done.
 
 # How to change your corpse dragger carries
 
-Go into your GunKolle.ahk
+1. Go into your GunKolle.ahk
 
-Find Doll1 and Doll2
+2. Find Doll1 and Doll2
 
 ![](https://i.imgur.com/RQAngjS.png)
 
-Change to the available dolls in under pics/DollList
+3. Change to the available dolls in under pics/DollList
 
 you can only use two dolls with the same class type else you also need to change the type as well
 
