@@ -1,8 +1,7 @@
-Setting up Sortie
+# Setting up Sortie
 
 WARNING: before you set this up, you should lock all your girls you want because this will disassemble those who are unlocked
 
-# How to change your corpse dragger carries
 
 Every single time you start the sortie, you must make sure your map is all the way zoomed out 
 
@@ -19,3 +18,22 @@ Next step is to make shortcuts in your Nox client, as Nox clients above v6.0 no 
 ![](https://i.imgur.com/KpQC3Th.jpg)
 
 Back out to home and you're done.
+
+
+# How to change your corpse dragger carries
+
+Go into your GunKolle.ahk
+
+Find Doll1 and Doll2
+
+![](https://i.imgur.com/RQAngjS.png)
+
+Change to the available dolls in under pics/DollList
+
+you can only use two dolls with the same class type else you also need to change the type as well
+
+![](https://i.imgur.com/s1LDHiJ.png)
+
+MAKE SURE THE DOLL IN DOLL1 DOESNT HAVE AMMO AND THE DOLL IN DOLL2 HAS AMMO READY
+
+![](https://i.imgur.com/UG9aDd7.png)
