@@ -11,4 +11,5 @@ Next step is to make shortcuts in your Nox client, as Nox clients above v6.0 no 
 2. quickly drag down to simulate the map movement, MAKE SURE TO LABEL IT TO "A"
 3. drag the gun button anywhere to the bottom corner
 
-![(right click open new image to zoom)](https://i.imgur.com/KpQC3Th.jpg)
+(right click open new image to zoom)
+![](https://i.imgur.com/KpQC3Th.jpg)
