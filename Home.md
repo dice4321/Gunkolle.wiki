@@ -1,5 +1,7 @@
 Setting up Sortie
 
+WARNING: before you set this up, you should lock all your girls you want because this will disassemble those who are unlocked
+
 Every single time you start the sortie, you must make sure your map is all the way zoomed out 
 
 ![](https://i.imgur.com/u2XeGUC.jpg)
