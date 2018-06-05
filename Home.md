@@ -28,7 +28,7 @@ Back out to home and you're done.
 
 ![](https://i.imgur.com/RQAngjS.png)
 
-3. Change to the available dolls in under pics/DollList
+3. Change to the available dolls under pics/DollList
 
 you can only use two dolls with the same class type else you also need to change the type as well
 
