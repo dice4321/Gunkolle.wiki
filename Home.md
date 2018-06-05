@@ -13,3 +13,5 @@ Next step is to make shortcuts in your Nox client, as Nox clients above v6.0 no 
 
 (right click open new image to zoom)
 ![](https://i.imgur.com/KpQC3Th.jpg)
+
+back out to home and your done.
