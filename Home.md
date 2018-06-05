@@ -34,6 +34,9 @@ you can only use two dolls with the same class type else you also need to change
 
 ![](https://i.imgur.com/s1LDHiJ.png)
 
-MAKE SURE THE DOLL IN DOLL1 DOESNT HAVE AMMO AND THE DOLL IN DOLL2 HAS AMMO READY
+MAKE SURE THE DOLL IN DOLL1 DOESNT HAVE AMMO 
 
 ![](https://i.imgur.com/UG9aDd7.png)
+
+AND THE DOLL IN DOLL2 HAS AMMO READY
+![](https://i.imgur.com/JcMVHtL.png)
