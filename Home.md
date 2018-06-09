@@ -28,6 +28,17 @@ Back out to home and you're done.
 
 3. Change to the available dolls under pics/DollList
 
+Current list of avaiable dolls:
+* 9A91
+* AR15
+* FAL
+* G36
+* M4A1
+* M4SOPMODII
+* M416
+* M14
+* WA2000
+
 you can only use two dolls with the same class type else you also need to change the type as well
 
 ![](https://i.imgur.com/hDxXZaP.png)
