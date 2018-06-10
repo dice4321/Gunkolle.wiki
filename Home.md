@@ -42,7 +42,10 @@ Current list of avaiable dolls:
 * MosinNagant
 * SpringField
 
-you can only use two dolls with the same class type else you also need to change the type as well
+you can only use two dolls with the same class type (RF+ RF, AR + AR)
+
+If you want to switch from one class type to another you need to change the weapon class field to either 
+Rifle or AssaultRifle
 
 ![](https://i.imgur.com/hDxXZaP.png)
 
