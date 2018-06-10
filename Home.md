@@ -41,6 +41,7 @@ Current list of avaiable dolls:
 * WA2000
 * MosinNagant
 * SpringField
+
 you can only use two dolls with the same class type else you also need to change the type as well
 
 ![](https://i.imgur.com/hDxXZaP.png)
