@@ -49,7 +49,7 @@ Rifle or AssaultRifle
 
 ![](https://i.imgur.com/hDxXZaP.png)
 
-BOTH DOLLS MUST BE IN EITHER, THE FIRST SLOT OR THE SECOND SLOT
+DOLL MUST BE IN EITHER, THE FIRST SLOT OR THE SECOND SLOT
 
 ![](https://i.imgur.com/vK3bRUv.png)
 
