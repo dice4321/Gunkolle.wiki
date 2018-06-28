@@ -3,7 +3,7 @@
 WARNING: before you set this up, you should lock all your girls you want because this will disassemble those who are unlocked
 
 
-Every single time you start the sortie, you must make sure your map is all the way zoomed out and that the default world is 4
+Every single time you start the sortie, you must make sure your map is all the way zoomed out and that the default world is the world you're planning to go to
 
 ![](https://i.imgur.com/u2XeGUC.jpg)
 
