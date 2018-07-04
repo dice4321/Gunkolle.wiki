@@ -1,4 +1,4 @@
-If you want to use auto production, you must go into your config file and set it from 0 to 1
+If you want to use auto production, you must go into your config file and set tdolls or equipment from 0 to 1
 
 ![](https://i.imgur.com/oiFVwUM.png)
 
