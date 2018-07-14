@@ -1,4 +1,4 @@
-# Sorting (experimental) and 4_3E
+# Sorting (experimental) and 4_3E/5_4/0_2
 # Setting up Sortie
 
 WARNING: before you set this up, you should lock all your girls you want because this will disassemble those who are unlocked
