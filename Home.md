@@ -37,7 +37,7 @@ Current list of avaiable dolls:
 * G41
 * M4A1
 * M4SOPMODII
-* M416
+* HK416
 * M14
 * WA2000
 * MosinNagant
