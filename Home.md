@@ -33,15 +33,18 @@ Current list of avaiable dolls:
 * 9A91
 * AR15
 * FAL
+* G11
 * G36
 * G41
+* HK416
 * M4A1
 * M4SOPMODII
-* HK416
 * M14
 * WA2000
 * MosinNagant
+* OTS14
 * SpringField
+* TYPE95
 
 you can only use two dolls with the same class type (RF+ RF, AR + AR)
 
